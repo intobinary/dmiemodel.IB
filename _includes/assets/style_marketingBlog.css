@@ -1,0 +1,41 @@
+/*** COLORS ***/
+.master span:nth-child(1) { background-color: #04EA60; }
+
+.master { background-color: #eee; }
+/*** END COLORS ***/
+
+/*** FONTS ***/
+.master { text-align: center; }
+/*** END FONTS ***/
+
+/*** MEDIA ***/
+/*** END MEDIA ***/
+
+/*** COMPONENTS ***/
+	/*** COMMONS ***/
+	.master { padding: 1.8em; }
+	
+	/*** .master ***/
+	.master span:nth-child(1) {
+		display: inline-block;
+		padding: .7em 1em;
+		margin-bottom: 1em;
+	}
+	
+/*** END COMPONENTS ***/
+
+/*** MEDIA-QUERIES ***/
+@media screen and (max-width: 50em) {
+	/*** FONTS ***/
+	.master h2 { font-size: 1.6em; }
+	
+}
+@media screen and (min-width: 50em) {
+	/*** FONTS ***/
+	.master h2 { font-size: 3em; }
+
+	/*** COMPONENTS: .masters ***/
+		/*** VIEWPORT: .master ***/
+		.master { padding-left: 7em; padding-right: 7em; }		
+}
+/*** END MEDIA-QUERIES ***/

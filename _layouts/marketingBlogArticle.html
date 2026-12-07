@@ -1,0 +1,35 @@
+---
+layout: marketing
+---
+		<main>
+			{% include components/marketing_menu.html %}
+			
+			<section class="master">
+				<span>Welcome to our Blog</span>
+				<br />
+				<span>Article Written by Divine Malala on December 7, 2026</span>{% if page.original != true %}
+				<br /><span>Translated by the Team</span>{% endif %}
+				<h2>Informal activity is not outside the economy. It is outside the data.</h2>
+			</section>
+
+			<!--			
+			<section class="master">
+				<h2>{{ site.data.localization.[page.lang].headerH2 }}</h2>
+				<p>{{ site.data.localization.[page.lang].headerDescription }}</p>
+				<nav>
+					<a href="/marketing/{{ page.lang }}/{{ site.data.localization.[page.lang].menu[1] }}/" class="u-btn_cta">{{ site.data.localization.[page.lang].ctaFreetrial[0] }}</a>
+
+					<figure class="u-users">
+						<ul>
+							<li><img src="/assets/images/placeholder-3x4.png" /></li>
+							<li><img src="/assets/images/placeholder-3x4.png" /></li>
+							<li><img src="/assets/images/placeholder-3x4.png" /></li>
+						</ul>
+						<figcaption class="CSScentered">{{ site.data.localization.[page.lang].ctaFreetrial[1] }}</figcaption>
+					</figure>
+				</nav>
+			</section>
+			-->
+			
+			{% include components/marketing_footer.html %}
+		</main>
