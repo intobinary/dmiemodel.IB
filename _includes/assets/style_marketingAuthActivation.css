@@ -1,0 +1,35 @@
+/*** CANCEL ***/
+html, body, main { min-height: 100%; }
+/*** END CANCEL ***/
+
+/*** COLORS ***/
+.activation { background-color: #eee; }
+/*** END COLORS ***/
+
+/*** FONTS ***/
+/*** END FONTS ***/
+
+/*** MEDIA ***/
+.activation img { background-color: white; }
+/*** END MEDIA ***/
+
+/*** COMPONENTS ***/
+	/*** COMMONS ***/
+	.activation img { border-radius: 50%; }
+
+	/*** .activation ***/
+	.activation img {
+		width: 40%; height: auto;
+		display: block;
+		margin: 1.2em auto;
+	}
+/*** END COMPONENTS ***/
+
+/*** MEDIA-QUERIES ***/
+@media screen and (max-width: 50em) {
+
+}
+@media screen and (min-width: 50em) {
+
+}
+/*** END MEDIA-QUERIES ***/

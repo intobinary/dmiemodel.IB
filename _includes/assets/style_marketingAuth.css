@@ -1,0 +1,73 @@
+/*** CANCEL ***/
+html, body, main { min-height: 100%; }
+/*** END CANCEL ***/
+
+/*** COLORS ***/
+.auth fieldset fieldset button { background-color: #04EA60; }
+
+.auth { background-color: #eee; }
+
+.auth form { background-color: rgba(0, 0, 0, .1); }
+/*** END COLORS ***/
+
+/*** FONTS ***/
+.auth form p { font-size: .8em; }
+	/*** CSS-HACKS: FONTS ***/
+	.auth form p * { font-size: 1em; }
+
+.auth form,
+.auth form input { text-align: center; }
+/*** END FONTS ***/
+
+/*** MEDIA ***/
+/*** END MEDIA ***/
+
+/*** COMPONENTS ***/
+	/*** COMMONS ***/
+	main { display: flex; }
+	main { flex-direction: column; }
+	.auth { flex: 1; }
+	
+	.auth { padding: 1.8em; }
+	
+	/*** .auth ***/
+	.auth h4 { margin-bottom: .4em; }
+	.auth form {
+		margin: 3em auto;
+	}
+	.auth form fieldset {
+		margin: 1.7em 0;
+	}
+	.auth form fieldset * {
+		display: block;
+		padding: .7em 1em;
+		margin: 0 auto;
+	}
+	.auth form fieldset input,
+	.auth form fieldset button {
+		margin-bottom: 1.8em;
+	}
+	
+	/*** footer ***/
+	footer { margin-top: 3em; }
+
+/*** END COMPONENTS ***/
+
+/*** MEDIA-QUERIES ***/
+@media screen and (max-width: 50em) {
+	/*** FONTS ***/
+	.auth form h4 { font-size: 1.4em; }
+
+	/*** COMPONENTS: .auth ***/
+		/*** VIEWPORT: .auth ***/
+		.auth form { padding: 1.8em; }
+		.auth form fieldset * { width: 100%; }
+}
+@media screen and (min-width: 50em) {
+	/*** FONTS ***/
+	.auth form h4 { font-size: 1.8em; }
+	
+	/*** COMMONS ***/
+	.auth { padding-left: 7em; padding-right: 7em; }
+}
+/*** END MEDIA-QUERIES ***/
