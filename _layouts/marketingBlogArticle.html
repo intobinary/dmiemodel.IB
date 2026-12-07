@@ -5,11 +5,11 @@ layout: marketing
 			{% include components/marketing_menu.html %}
 			
 			<section class="master">
-				<span>Welcome to our Blog</span>
-				<br />
-				<span>Article Written by Divine Malala on December 7, 2026</span>{% if page.original != true %}
-				<br /><span>Translated by the Team</span>{% endif %}
-				<h2>Informal activity is not outside the economy. It is outside the data.</h2>
+				<span>{{ site.data.localization.[page.lang].blogHeader }}</span>
+				<br />{% assign vblogDate = page.blogDate | split: "-" %}{% assign iBlogMonth = vblogDate[1] | minus: 1 %}{% assign vDay = page.blogDate | date: "%-d" %}
+				<span>{{ site.data.localization.[page.lang].blogAuthor[0] }} {{ page.blogAuthor }} {{ site.data.localization.[page.lang].blogAuthor[1] }} {% if page.lang == "en" %}{{ page.blogDate | date_to_long_string: "ordinal", "US" }}{% elsif page.lang == "fr" %}{% if vDay == "1" %}1er{% else %}{{ vDay }}{% endif %} {{ site.data.localization.fr.blogMonths[iBlogMonth] | capitalize }} {{ page.blogDate | date: "%Y" }}{% endif %}.</span>{% if page.original != true %}
+				<br /><span>{{ site.data.localization.[page.lang].blogAuthorExt }}.</span>{% endif %}
+				<h2>{{ page.blogTitle }}</h2>
 			</section>
 
 			<!--			
