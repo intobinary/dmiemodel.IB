@@ -36,6 +36,28 @@
 		<meta name="copyright" content="Into Binary Research Insititute" />
 		<meta name="generator" content="Jekyll 4.2.4" />
 		<meta name="google-site-verification" content="8_WWbmfmaPGv0SxI4YU8LYpmNmWbvXMK691HUYmPJJg" />	
+		
+		{% if page.url contains "blog" %}
+			<meta property="og:title" content="{{ page.blogTitle}}" />
+			<meta property="og:description" content="{{ page.blogDescription }}" />
+			<meta property="og:type" content="article" />
+			<meta property="og:image" content="/assets/images/" />
+
+			<script type="application/ld+json">
+				{
+					"@context": "https://schema.org",
+					"@type": "BlogPosting",
+					"headline": {{ page.blogTitle | jsonify }},
+					"author": {
+						"@type": "Person",
+						"name": {{ page.blogAuthor | jsonify }}
+					},
+					"datePublished": "{{ page.blogDate }}",
+					"url": "{{ site.url }}{{ page.permalink }}"
+				}
+			</script>
+			
+		{% endif %}
 	</head>
 	
 	<body>

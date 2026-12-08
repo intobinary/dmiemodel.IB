@@ -13,6 +13,7 @@
 
 /*** COLORS ***/
 .u-btn_cta { background-color: #04EA60; }
+.menu-items a.is-active { color: #04EA60; }
 
 .menu { background-color: #eee; }
 

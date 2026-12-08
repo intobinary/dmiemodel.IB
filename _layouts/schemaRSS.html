@@ -1,0 +1,21 @@
+---
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Blog Articles | DMIE Model Calculator</title>
+        <link>https//dmiemodel.intobinary.org/</link>
+        <description>Economics, informal economy measurement, and the DMIE Model</description>
+        <language>{{ page.lang }}</language>
+		{% for blogArticles in site.marketing %}{% if blogArticles.layout == "marketingBlogArticle" and blogArticles.lang == page.lang %}
+			<item>
+				<title>{{ blogArticles.blogTitle }}</title>
+				<link>https://dmiemodel.intobinary.org{{ blogArticles.permalink }}</link>
+				<guid>https://dmiemodel.intobinary.org{{ blogArticles.permalink }}</guid>
+
+				<pubDate>{{ blogArticles.blogDate | date: "%a, %d %b %Y 00:00:00 GMT" }}</pubDate>
+				<description>{{ blogArticles.blogDescription }}</description>
+			</item>
+		{% endif %}{% endfor %}
+    </channel>
+</rss>

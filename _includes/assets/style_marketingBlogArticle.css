@@ -1,6 +1,9 @@
 /*** COLORS ***/
 .master span:nth-child(1) { background-color: #04EA60; }
 
+.article strong { color: #AAA !important; }
+
+.article,
 .master { background-color: #eee; }
 /*** END COLORS ***/
 
@@ -13,7 +16,11 @@
 
 /*** COMPONENTS ***/
 	/*** COMMONS ***/
+	.article,
 	.master { padding: 1.8em; }
+	
+	/*** .article ***/
+	.article { margin-bottom: 4em !important; }
 	
 	/*** .master ***/
 	.master span:nth-child(1) {
@@ -36,6 +43,7 @@
 
 	/*** COMPONENTS: .masters ***/
 		/*** VIEWPORT: .master ***/
+		.article,
 		.master { padding-left: 7em; padding-right: 7em; }		
 }
 /*** END MEDIA-QUERIES ***/
