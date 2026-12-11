@@ -1,7 +1,9 @@
 en:
     blogHeader: "Welcome to the Blog"
-    blogAuthor: ["Article Written by ", " on "]
+    blogAuthor: "Divine Malala is an economist graduate from the _ University."
+    blogAuthorDetails: ["Article Written by ", " on "]
     blogAuthorExt: "Translated by Team"
+    blogAuthorMore: ["About the Author", "Read more from the author &rarr;"]
     blogMonths: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
     ctaFreetrial: ["Start Free Trial", "More than 124k users <br />worldwide trust us"]
     ctaFreetrial2: ["Unlock Your Free Trial", "You are joining Scientists, Policy Makers and Researchers of all fields."]
@@ -14,8 +16,10 @@ en:
     menuButtonLocalization: "View Site in English"
 fr:
     blogHeader: "Bienvenue au Blog"
-    blogAuthor: ["Article Écrit par ", " le "]
+    blogAuthor: "Divine Malala est une economiste gradué de l'University _."
+    blogAuthorDetails: ["Article Écrit par ", " le "]
     blogAuthorExt: "Traduit par l'Équipe"
+    blogAuthorMore: ["À propos de l'Auteur", "En lire plus de cet auteur &rarr;"]
     blogMonths: ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
     ctaFreetrial: ["Commencer l'Essai Gratuit", "Plus de 124k utilisateurs <br />dans le monde nous font confiance"]
     ctaFreetrial2: ["Débloquer Votre Essai Gratuit", "Vous rejoignez des Scientifiques, des Faiseurs de Lois, et des Chercheurs de tous domaines."]

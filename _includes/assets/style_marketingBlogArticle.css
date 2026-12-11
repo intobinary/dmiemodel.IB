@@ -1,14 +1,21 @@
 /*** COLORS ***/
-.master span:nth-child(1) { background-color: #04EA60; }
+.share a { background-color: #04EA60; }
 
 .article strong { color: #AAA !important; }
 
 .article,
-.master { background-color: #eee; }
+.author,
+.master,
+.share { background-color: #eee; }
+
+.master span:nth-child(1) { background-color: white; }
 /*** END COLORS ***/
 
 /*** FONTS ***/
-.master { text-align: center; }
+.author h4 { font-size: 1.8em; }
+
+.master,
+.share { text-align: center; }
 /*** END FONTS ***/
 
 /*** MEDIA ***/
@@ -19,14 +26,30 @@
 	.article,
 	.master { padding: 1.8em; }
 	
-	/*** .article ***/
-	.article { margin-bottom: 4em !important; }
+	/*** .author ***/
+	.author {
+		padding: 4em; 
+		margin: 4em auto;
+	}
+	.author p {
+		padding: 1em 0;
+	}
 	
 	/*** .master ***/
 	.master span:nth-child(1) {
 		display: inline-block;
 		padding: .7em 1em;
 		margin-bottom: 1em;
+	}
+	
+	/*** .share ***/
+	.share {
+		padding: 1.8em;
+	}
+	.share a {
+		display: inline-block;
+		padding: .7em 1em; padding-left: 1.8em;
+		margin: .5em;
 	}
 	
 /*** END COMPONENTS ***/
