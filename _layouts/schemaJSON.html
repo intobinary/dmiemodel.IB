@@ -1,0 +1,13 @@
+---
+---
+{
+	lang: "{{ page.lang }}",
+	feed: { {% for blogArticles in site.marketing %}{% if blogArticles.layout == "marketingBlogArticle" and blogArticles.lang == page.lang %}
+		{
+			title: "{{ blogArticles.blogTitle }}"
+			url: "https://dmiemodel.intobinary.org{{ blogArticles.permalink }}",
+			date: "{{ blogArticles.blogDate | date: "%a, %d %b %Y 00:00:00 GMT" }}",
+			description: {{ blogArticles.blogDescription }}"
+		}{% if !forloop.last %},{% endif %} {% endif %}{% endfor %}
+	}
+}

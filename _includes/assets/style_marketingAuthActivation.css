@@ -1,33 +1,120 @@
 /*** CANCEL ***/
 html, body, main { min-height: 100%; }
+
+.activation input, .activation select { display: block; }
 /*** END CANCEL ***/
 
+/*** Z-INDEXES ***/
+.invitations label { position: relative; z-index: 8; }
+.invitations .invitations_dock { position: relative; z-index: 18; }
+/*** END Z-INDEXES ***/
+
 /*** COLORS ***/
-.activation { background-color: #eee; }
+.activation-details-offer,
+.invitations_dock { background-color: #04EA60; }
+
+.activation,
+.client,
+.people { background-color: #eee; }
+
+.activation-details-offer a { background-color: white; }
 /*** END COLORS ***/
 
 /*** FONTS ***/
+.activation-details h4 { font-size: 3em; }
+.activation-forms h4,
+.activation-details-offer p span { font-size: 1.8em; }
+
+.people { text-align: center; }
 /*** END FONTS ***/
 
 /*** MEDIA ***/
-.activation img { background-color: white; }
+.client img { background-color: white; }
 /*** END MEDIA ***/
 
 /*** COMPONENTS ***/
 	/*** COMMONS ***/
-	.activation img { border-radius: 50%; }
-
+	.client img { border-radius: 50%; }
+	
 	/*** .activation ***/
-	.activation img {
+	.activation,
+	.activation-details article { display: flex; }
+	.activation,
+	.activation-details article { align-items: flex-end; }
+	.activation > article:nth-child(1),
+	.activation-details-offer { flex: 1; }
+
+	.activation h4 {
+		margin-bottom: 1em;
+	}
+	.activation > article {
+		padding: 1.8em;
+	}
+	.activation-details ul {
+		overflow: auto;
+	}
+	.activation-details ul li {
+		float: left; width: 33.333%;
+		padding: .5em 0;
+	}
+	.activation-details > p { padding: 1em 0; }
+	
+	.activation-details-offer {
+		padding: 1em;
+	}
+	.activation-details-offer p:nth-child(3) {
+		display: block;
+		margin: 1em 0;
+	}
+	
+	.activation-forms input,
+	.activation-forms select {
+		padding: .5em 1em;
+		margin: .5em 0 1.8em 0;
+	}
+	.activation-forms input.u-btn_cta {
+		margin: 0;
+	}
+
+	/*** .client ***/
+	.client img {
 		width: 40%; height: auto;
 		display: block;
 		margin: 1.2em auto;
 	}
+	
+	/*** .invitations ***/
+	.invitations {
+		position: fixed; top: .1em; right: .1em;
+		width: 100%; height: 100%;
+	}
+	.invitations label {
+		position: absolute; top: .1em; right: .1em;
+		width: 100%; height: 100%;
+	}
+	
+	/*** .people ***/
+	.people ul { display: flex; }
+	.people ul li { flex: 1; }
+	
+	.people { margin: 4em 0; }
+	.people ul li img { }
+	.people .u-btn_cta {
+		display: inline-block;
+		margin-top: 4em;
+	}
 /*** END COMPONENTS ***/
+
+/*** INTERRACTIONS ***/
+.invitations { display: none; }
+#chbx4invitations:checked ~ main .invitations { display: flex; }
+/*** END INTERRACTIONS ***/
 
 /*** MEDIA-QUERIES ***/
 @media screen and (max-width: 50em) {
-
+	/*** .activation ***/
+		/*** viewport: .activation ***/
+		.activation * { flex-direction: column !important; }
 }
 @media screen and (min-width: 50em) {
 

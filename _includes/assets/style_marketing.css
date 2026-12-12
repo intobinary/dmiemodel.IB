@@ -13,6 +13,7 @@
 
 /*** COLORS ***/
 .u-btn_cta { background-color: #04EA60; }
+	input.u-btn_cta { background-color: #04EA60 !important; }
 .menu-items a.is-active { color: #04EA60; }
 
 .menu { background-color: #eee; }
@@ -27,15 +28,20 @@
 @font-face { font-family: "Arial Black"; src: url("/assets/fonts/ariblk.ttf"); }
 * { font-family: "Arial Black"; }
 
+.menu article .u-btn_cta,
 .menu .u-btn_link { font-size: .7em; }
 
 footer,
 .m-section-hgroup { text-align: center; }
+.menu .u-btn_cta { text-align: left; }
 .u-users figcaption { text-align: left; }
 .menu-items a.is-active,
 .menu-items a:hover,
 .menu-items a:active,
 .menu-items a:focus,
+.u-btn_link:hover,
+.u-btn_link:active,
+.u-btn_link:focus,
 .u-btn_cta:hover,
 .u-btn_cta:active,
 .u-btn_cta:focus { text-decoration: underline; }
@@ -47,7 +53,7 @@ html { background-image: url("/assets/images/math_background.png"); }
 	html { background-size: cover; background-color: #eee; }
 	body { background-color: rgba(255, 255, 255, .96); }
 
-.menu .u-btn_cta { background-size: 79%; }
+.menu .u-btn_cta {// background-size: 79%; }
 
 .u-users ul li:nth-child(3) img { background-color: rgba(0, 0, 0, .1); }
 .u-users ul li:nth-child(2) img { background-color: rgba(0, 0, 0, .4); }
@@ -96,22 +102,41 @@ html { background-image: url("/assets/images/math_background.png"); }
 	}
 	.menu { padding: 1.8em; }
 
+	.menu .u-btn_cta img { border-radius: 50%; overflow: hidden; }
 	.menu {// border-radius: 1em 1em 0 0; }
 	
 	/*** .menu ***/
 	.menu,
+	.menu article,
+	.menu .u-btn_cta,
 	.menu-items { display: flex; }
-	.menu { align-items: center; }
+	.menu,
+	.menu article,
+	.menu .u-btn_cta { align-items: center; }
 	.menu-items { justify-content: center; }
 	.menu-items { flex: 1; }
 	
 	.menu-items li {
 		padding: 0 1em; 
 	}
+	
+	.menu .u-btn_cta img {
+		width: auto; height: 1.8em;
+	}
+		/*** CSS-HACK: .menu ***/
+		.menu article { justify-content: flex-end; }
+
+		.menu article { width: 14em; }
+		.menu article .u-btn_cta { padding: .7em; }
 /*** END COMPONENTS ***/
 
 /*** INTERACTIVITY ***/
- { cursor: pointer; }
+.u-btn_cta { cursor: pointer; }
+
+.menu .u-btn_cta span { width: 0; overflow: hidden; }
+.menu .u-btn_cta:hover span,
+.menu .u-btn_cta:active span,
+.menu .u-btn_cta:focus span { width: auto; padding-left: .7em; }
 /*** END INTERACTIVITY ***/
 
 /*** MEDIA-QUERIES ***/
@@ -131,8 +156,8 @@ html { background-image: url("/assets/images/math_background.png"); }
 		/*** VIEWPORT: .menu ***/
 		.menu-items { display: none; }
 		.menu .u-btn_cta {
-			text-indent: -9999px;
-			width: 1.8em;
+//			text-indent: -9999px;
+//			width: 1.8em;
 		}
 }
 @media screen and (min-width: 50em) {
@@ -171,6 +196,7 @@ html { background-image: url("/assets/images/math_background.png"); }
 	/*** .CSS ***/
 	.CSSunderline { text-decoration: underline; }
 	.CSSspacer { flex: 1 !important; }
+	.CSSstrike { text-decoration: line-through !important; }
 	.CSSnoWrap {
 		white-space: nowrap;
 		word-break: keep-all;

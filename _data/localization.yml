@@ -1,4 +1,5 @@
 en:
+    activationLanguages: ["English (EN)", "French (FR)"]
     blogHeader: "Welcome to the Blog"
     blogAuthor: "Divine Malala is an economist graduate from the _ University."
     blogAuthorDetails: ["Article Written by ", " on "]
@@ -14,7 +15,9 @@ en:
     menu: ["features", "pricing", "blog"]
     menu2: ["features", "solutions", "pricing", "resources"]
     menuButtonLocalization: "View Site in English"
+    menuButtonSignIn: "Sign in to <br />your Account"
 fr:
+    activationLanguages: ["Français (FR)", "Anglais (EN)"]
     blogHeader: "Bienvenue au Blog"
     blogAuthor: "Divine Malala est une economiste gradué de l'University _."
     blogAuthorDetails: ["Article Écrit par ", " le "]
@@ -30,3 +33,4 @@ fr:
     menu: ["fonctionnalités", "tarifs", "blog"]
     menu2: ["fonctionnalités", "tarifs"]
     menuButtonLocalization: "Voir le site en français"
+    menuButtonSignIn: "Se Connecter <br />au Compte"

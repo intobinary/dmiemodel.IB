@@ -12,10 +12,14 @@
 /*** END COLORS ***/
 
 /*** FONTS ***/
+.dmie a,
+.dmie h4,
 .author h4 { font-size: 1.8em; }
 
 .master,
 .share { text-align: center; }
+.dmie-links { text-align: right; }
+.dmie a { text-decoration: underline; }
 /*** END FONTS ***/
 
 /*** MEDIA ***/
@@ -25,14 +29,25 @@
 	/*** COMMONS ***/
 	.article,
 	.master { padding: 1.8em; }
+
+	.dmie,
+	.author { padding: 4em; }
+	.dmie p,
+	.author p { padding: 1em 0; }
+	
+	/*** .dmie ***/
+	.dmie { display: flex; }
+	.dmie-links { flex: 1; }
+	
+	.dmie-links { margin-left: 4em; }
+	.dmie a {
+		display: block;
+		margin-bottom: 1em;
+	}
 	
 	/*** .author ***/
 	.author {
-		padding: 4em; 
-		margin: 4em auto;
-	}
-	.author p {
-		padding: 1em 0;
+		margin-top: 4em;
 	}
 	
 	/*** .master ***/

@@ -1,8 +1,9 @@
 ---
 layout: marketing
 ---
+		<input type="checkbox" id="chbx4invitations" name="chbx4invitations" />
 		<main class="pg-authActivation">{% include components/marketing_menu.html %}
-			<section class="m-section activation">
+			<section class="m-section client">
 				<hgroup class="m-section-hgroup">
 					<span>Become Limitless</span>
 					<h3>Welcome, Client 1</h3>
@@ -13,4 +14,79 @@ layout: marketing
 					<img src="/assets/images/dmie_features_4.png" />
 				</article>
 			</section>
+			
+			<section class="activation">
+				<article class="activation-details">
+					<h4>Stay Truly Private with Premium VPN</h4>
+					
+					<ul class="CSSspacer">
+						<li>&check; Tracked blocked</li>
+						<li>&check; Smart site filters</li>
+						<li>&check; Cookies enabled</li>
+						<li>&check; Ad enabler</li>
+						<li>&check; Browsing history saved</li>
+						<li>& much more</li>
+					</ul>
+
+					<article>
+						<p>
+							No ads, no history, no tracking. Just fast, clean browsing on every device you own.
+							<br /><br /><br />
+							One Premium subscription for all your devices: iOS, Android, macOS & Windows
+						</p>
+						
+						<aside class="activation-details-offer">
+							<hgroup class="CSScentered">
+								<span>1 year</span>
+								<span class="CSSspacer"></span>
+								<span>Save 90%</span>
+							</hgroup>
+							<p><span>$3.99</span>/month</p>
+							<p class="CSSnoWrap">from <span class="CSSstrike">$119.88</span> <br />to $47.88 billed once</p>
+							
+							<a href="" class="u-btn_cta CSSnoWrap">Get Premium</a>
+						</aside>
+					</article>
+				</article>
+				
+				<article class="activation-forms">
+					<h4>Already Paid?</h4>
+				
+					<form method="post" action="">
+						<span>Enter your License Code:</span>
+						<input type="text" />
+						
+						<span>Choose your Software Language</span>
+						<select>{% for data in site.data.localization.[page.lang].activationLanguages %}<option>{{ data }}</option>{% endfor %}</select>
+						
+						<input type="submit" class="u-btn_cta" value="ACTIVATE YOUR SOFTWARE" />
+					</form>
+				</article>
+			</section>
+			
+			<section class="m-section people">
+				<hgroup class="m-section-hgroup">
+					<h3>Your Invitations are Pending</h3>
+					<span>Invite a friend and get a free trial</span>
+				</hgroup>
+				
+				<ul>
+					<li class="CSScentered"><article>
+						<img src="/assets/images/icon_account_colors.png" />
+						<br />
+						<label for="chbx4invitations" class="u-btn_cta">Invite a Friend</label>
+					</article></li>
+					<li class="CSScentered"><article>
+						<img src="/assets/images/icon_account_colors.png" />
+						<br />
+						<label for="chbx4invitations" class="u-btn_cta">Invite a Friend</label>
+					</article></li>
+				</ul>
+			</section>
+			
+			<section class="invitations CSScentered"><article class="invitations_dock CSSmidWrap">
+				Send it to a friend
+			</article><label for="chbx4invitations"></label></section>
+			
+			{% include components/marketing_footer.html %}
 		</main>
