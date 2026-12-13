@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "https://dmie-model.intobinary.org/*"
+  to = "https://dmiemodel.intobinary.org/:splat"
+  status = 301
+  force = true
