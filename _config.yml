@@ -1,3 +1,7 @@
+url: https://dmiemodel.intobinary.org
+plugins:
+  - jekyll-sitemap
+
 GA_ID: G-5WQ8TJZ9NJ
 GA_StreamID: 16538961927
 GA_GTM: GTM-KR8RGFFT
