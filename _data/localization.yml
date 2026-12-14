@@ -6,6 +6,10 @@ en:
     blogAuthorExt: "Translated by Team"
     blogAuthorMore: ["About the Author", "Read more from the author &rarr;"]
     blogMonths: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+    blogNextHeader: ["What's Next?", "Explore our software, the DMIE Model Calculator"]
+    blogNextLink1: ["View Features", "/"]
+    blogNextLink2: ["Check Pricings", "/pricing/"]
+    blogNextLink3: ["Get a Free Trial", "/get_a_free_trial/"]
     ctaFreetrial: ["Start Free Trial", "More than 124k users <br />worldwide trust us"]
     ctaFreetrial2: ["Unlock Your Free Trial", "You are joining Scientists, Policy Makers and Researchers of all fields."]
     footer: "All Rights Reserved."
@@ -24,6 +28,10 @@ fr:
     blogAuthorExt: "Traduit par l'Équipe"
     blogAuthorMore: ["À propos de l'Auteur", "En lire plus de cet auteur &rarr;"]
     blogMonths: ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
+    blogNextHeader: ["Et la Suite?", "Explore notre Logicel: the DMIE Model Calculator"]
+    blogNextLink1: ["Voir les Fonctionnalités", "/"]
+    blogNextLink2: ["Checker les Tarifs", "/tarifs/"]
+    blogNextLink3: ["Commencer un Essai Gratuit", "/commencer_un_essai_gratuit/"]
     ctaFreetrial: ["Commencer l'Essai Gratuit", "Plus de 124k utilisateurs <br />dans le monde nous font confiance"]
     ctaFreetrial2: ["Débloquer Votre Essai Gratuit", "Vous rejoignez des Scientifiques, des Faiseurs de Lois, et des Chercheurs de tous domaines."]
     footer: "Tous Droits Réservés."

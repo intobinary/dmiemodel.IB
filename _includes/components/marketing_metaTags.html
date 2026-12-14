@@ -32,8 +32,14 @@
 		<meta name="copyright" content="Into Binary Research Insititute" />
 		<meta name="generator" content="Jekyll 4.2.4" />
 		<meta name="google-site-verification" content="8_WWbmfmaPGv0SxI4YU8LYpmNmWbvXMK691HUYmPJJg" />	
+		
+		<!--
+		<link rel="alternate" hreflang="x-default" href="{{ page.url }}">
+		-->
+		<link rel="alternate" hreflang="en" href="{{ page.localization_en }}">
+		<link rel="alternate" hreflang="fr" href="{{ page.localization_fr }}">
 
-		<!-- User preconnect to establish network connections early to improve perceived page speed -->{% for data in site.data.localization.[page.lang].menu %}
+		<!-- User preconnect to establish network connections early to improve perceived page speed -->{% for data in site.data.localization.[page.lang].menu %}{% if forloop.index > 2 %}{% continue %}{% endif %}
 		<link rel="preconnect" href="/marketing/{{ page.lang }}/{{ data }}"  />{% endfor %}
 		
 		{% include components/googleAnalytics.html %}
@@ -42,23 +48,26 @@
 			<meta property="og:type" content="article" />
 			<meta property="og:title" content="{{ page.blogTitle}}" />
 			<meta property="og:description" content="{{ page.blogDescription }}" />
-			<meta property="og:image" content="/assets/images/" />
-			<meta property="article:author" content="https://www.theguardian.com/profile/laurencochrane"/>
+			<meta property="og:locale" content="{% if page.lang == 'fr' %}fr_FR{% else %}en_US{% endif %}" />
+			<!--<meta property="og:image" content="/assets/images/" />-->
+			<meta property="article:author" content="https://instagram.com/DivineMalala"/>
 			<meta property="og:site_name" content="The DMIE Model Calculator"/>
-			<meta property="article:publisher" content="{{ site.url }}"/>
-			<meta property="og:url" content="https://www.theguardian.com/fashion/2026/dec/13/how-jeans-returned-to-fashion-limelight"/>
-			<meta property="article:published_time" content="2026-12-13T14:00:06.000Z"/>
-			<meta property="article:modified_time" content="2026-12-13T14:00:06.000Z"/>
+			<meta property="article:publisher" content="{{ site.LIVEurl }}"/>
+			<meta property="og:url" content="{{ page.url }}"/>
+			<meta property="article:published_time" content="{{ page.blogDate | date: '%Y-%m-%d' }}" />
+			<!--<meta property="article:modified_time" content="{{ page.blogDate | date: '%Y-%m-%dT%H:%M:%S.%LZ' }}"/> -->
 			<meta property="article:section" content="Economy"/>
-			<meta property="article:tag" content="Jeans,Fashion,Life and style,Met Gala,Met Gala 2026"/>
+			<meta property="article:tag" content="{% for data in page.blogTags %}{{ data }}{% if forloop.length > 1 %}{% if forloop.last %}{% continue %}{% endif %},{% endif %}{% endfor %}"/>
 
 			<meta property="og:image:width" content="1080"/>
 			<meta property="og:image:height" content="1350"/>
 
+			<!--
 			<meta property="fb:app_id" content="180444840287"/>
 			<meta property="al:ios:app_store_id" content="409128287"/>
 			<meta property="al:ios:url" content="gnmguardian://fashion/2026/dec/13/how-jeans-returned-to-fashion-limelight?contenttype=Article&source=applinks"/>
 			<meta property="al:ios:app_name" content="The Guardian"/>
+			-->
 			
 			<!--  This tag enables pages to be featured in Google Discover as large previews
                     See: https://developers.google.com/search/docs/advanced/mobile/google-discover?hl=en&visit_id=637424198370039526-3805703503&rd=1 -->
@@ -69,13 +78,31 @@
 					"@context": "https://schema.org",
 					"@type": "BlogPosting",
 					"headline": {{ page.blogTitle | jsonify }},
+					"inLanguage": "{{ page.lang }}",
+					"image": "{{ v_img }}",
 					"author": {
 						"@type": "Person",
 						"name": {{ page.blogAuthor | jsonify }}
 					},
 					"datePublished": "{{ page.blogDate }}",
-					"url": "{{ site.url }}{{ page.permalink }}"
+					"url": "{{ site.url }}{{ page.permalink }}",
+					{
+					  "@type": "BreadcrumbList",
+					  "itemListElement": [{% for data in site.data.localization.[page.lang].menu %}{% if data contains "blog" %}{% continue %}{% endif %}
+					  { "@type": "ListItem", "position": {{ forloop.index }}, "name": "{{ data | capitalize }} }", "item": "{{ site.LIVEurl }}marketing/{{ page.lang }}/{{ data | downcase }}/",{% endfor %}
+					  ]
+					}
 				}
 			</script>
 			
+			<script type="application/ld+json">
+			{
+			  "@context": "https://schema.org",
+			  "@type": "BreadcrumbList",
+			  "itemListElement": [{% for data in site.data.localization.[page.lang].menu %}{% if data contains "blog" %}{% continue %}{% endif %}
+				{ "@type": "ListItem", "position": {{ forloop.index }}, "name": {{ data | capitalize | jsonify }}, "item": "{{ site.LIVEurl }}marketing/{{ page.lang }}/{{ data | downcase }}/" },{% endfor %}
+				{ "@type": "ListItem", "position": {% for data in site.data.localization.[page.lang].menu %}{{ forloop.length }}{% break %}{% endfor %}, "name": "Free Trial", "item": "https://" },
+			  ]
+			}
+			</script>			
 		{% endif %}

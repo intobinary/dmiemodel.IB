@@ -8,6 +8,8 @@ localization_fr: /marketing/fr/blog/l_activite_informelle_n_est_pas_en_dehors_de
 
 blogTitle: "Informal activity is not outside the economy. It is outside the data."
 blogDescription: "Millions of people work, trade and produce every day without ever appearing in official statistics. Their activity is real, even when the records do not fully capture it. The DMIE Model helps estimate economic activity that exists beyond conventional measurement systems."
+blogTags: ["Money", "Money2"]
+
 blogAuthor: "Divine Malala"
 blogDate: "7-12-2026"
 ---
